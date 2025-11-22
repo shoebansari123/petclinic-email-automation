@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Stop All",
+      "type": "shell",
+      "command": "taskkill /F /IM python.exe",
+      "problemMatcher": []
+    }
+  ]
+}

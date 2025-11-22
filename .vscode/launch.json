@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Start FastAPI Server",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "app:app",
+        "--reload"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Start Scheduler",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scheduler.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
